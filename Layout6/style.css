@@ -1,0 +1,239 @@
+body{
+    margin: 0;
+    box-sizing: border-box;
+    height: 100vh;
+}
+.root{
+    box-sizing: border-box;
+    border-width: 0;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.headerComponent{
+    background-color:#e5e7eb;
+    padding-bottom: 0.15rem;
+    padding-top: 0.15rem;
+    border-bottom: 1px solid rgb(229 231 235 / var(--tw-border-opacity, 1));
+    
+}
+.headerText{
+    margin-left: 10px;
+    padding: 5px;
+    color: rgb(115 115 115 / var(--tw-text-opacity, 1));
+    font-size: 0.5rem;
+}
+.mainComponent{
+    flex: 1;
+    overflow: scroll;
+    display: flex;
+    flex-direction: column;
+}
+.topNavBar{
+    padding-left: 0.9rem;
+    padding-right: 0.9rem;
+    border-bottom: 1px solid rgb(229 229 229 / var(--tw-border-opacity, 1));
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    height: 2.1rem;
+    gap: 0.6rem;
+}
+.firstIcon{
+    width: 1.2rem;
+    height: 1.2rem;
+    border-radius: 0.15rem;
+    background-color: rgb(229 229 229 / var(--tw-bg-opacity,1));
+}
+.searchBar{
+    background-color: rgb(229 229 229 / var(--tw-bg-opacity,1));
+    width: 7.2rem;
+    height: 0.9rem;
+    border-radius: 0.15rem;
+}
+.emptySpace{
+    flex: 1;
+}
+.firstButton{
+    background-color: rgb(245 245 245 / var(--tw-bg-opacity,1));
+    width: 3rem;
+    height: 1.2rem;
+    border-radius: 0.15rem;
+}
+.secondButton{
+    background-color: rgb(23 23 23 / var(--tw-bg-opacity,1));
+    width: 3rem;
+    height: 1.2rem;
+    border-radius: 0.15rem;
+}
+.contentArea{
+    padding: 0.9rem;
+    background-color: rgb(245 245 245 / var(--tw-bg-opacity,1));
+    border-bottom: 1px solid rgb(229 229 229 / var(--tw-border-opacity, 1));
+}
+.contentCard{
+    gap: 0.9rem;
+    display: flex;
+    flex-direction: row;
+}
+.image{
+    background-color: rgb(212 212 212 / var(--tw-bg-opacity,1));
+    width: 3rem;
+    height: 3rem;
+    border-radius: 9999px;
+}
+.description{
+    display: flex;
+    flex-direction: column;
+    flex:1;
+    gap: 0.3rem;
+}
+.firstLine{
+    background-color: rgb(212 212 212 / var(--tw-bg-opacity,1));
+    width: 9.6rem;
+    height: 1.2rem;
+    border-radius: 0.15rem;
+}
+.secondLine{
+    background-color: rgb(229 229 229 / var(--tw-bg-opacity,1));
+    width: 14.4rem;
+    height: 0.75rem;
+    border-radius: 0.15rem;
+}
+.twoButtons{
+    display: flex;
+    flex-direction: row;
+    gap: 0.6rem;
+    margin-top: 0.3rem;
+}
+.button{
+    background-color: white;
+    border: 1px solid rgb(212 212 212 / var(--tw-border-opacity, 1));
+    width: 4.2rem;
+    height: 1.2rem;
+    border-radius: 0.15rem;
+}
+.descriptiveSection{
+    display: flex;
+    flex-direction: row;
+    flex:1;
+}
+.leftTable{
+    display: flex;
+    flex-direction: column;
+    flex:1;
+}
+.leftTableNavigation{
+    padding-left: 0.9rem;
+    padding-right: 0.9rem;
+    border-bottom: 1px solid rgb(229 229 229 / var(--tw-border-opacity, 1));
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.9rem;
+    height: 1.8rem;
+}
+.darkBox{
+    background-color: rgb(23 23 23 / var(--tw-border-opacity, 1));
+    width: 2.4rem;
+    height: 0.75rem;
+    border-radius: 0.15rem;
+}
+.lightBox{
+    background-color: rgb(229 229 229 / var(--tw-bg-opacity,1));
+    width: 2.4rem;
+    height: 0.75rem;
+    border-radius: 0.15rem;
+}
+.leftTableBody{
+    padding: 0.9rem;
+    overflow: scroll;
+    flex:1;
+}
+.leftTableBodyGrid{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.9rem;
+}
+.leftTableCard{
+    gap: 0.6rem;
+    display: flex;
+    flex-direction: column;
+
+}
+.cardTitle{
+    background-color: rgb(229 229 229 / var(--tw-bg-opacity,1));
+    width: 4.8rem;
+    height: 0.9rem;
+    border-radius: 0.15rem;
+}
+.cardSection{
+    padding-top: 0.3rem;
+    padding-bottom: 0.3rem;
+    display: flex;
+    border-bottom: 1px solid rgb(245 245 245 / var(--tw-border-opacity, 1));
+    flex-direction: row;
+    justify-content: start;
+}
+.cardSectionItem1{
+    background-color: rgb(229 229 229 / var(--tw-bg-opacity,1));
+    width: 3rem;
+    height: 0.6rem;
+    border-radius: 0.15rem;
+}
+.cardSectionItem2{
+    background-color: rgb(245 245 245 / var(--tw-bg-opacity,1));
+    width: 6rem;
+    height: 0.6rem;
+    border-radius: 0.15rem;
+}
+.rightTable{
+    padding: 0.6rem;
+    border-left: 1px solid rgb(229 229 229 / var(--tw-border-opacity, 1));
+    width: 12rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+.rightTableTitle{
+    background-color: rgb(229 229 229 / var(--tw-bg-opacity,1));
+    width: 3.6rem;
+    height: 0.9rem;
+    border-radius: 0.15rem;
+}
+.rightTableCard{
+    background-color: rgb(250 250 250 / var(--tw-bg-opacity,1));
+    border-radius: 0.3rem;
+    gap: 0.45rem;
+    display: flex;
+    flex-direction: row;
+    padding: 0.45rem;
+}
+.rightTableCardImage{
+    background-color: rgb(229 229 229 / var(--tw-bg-opacity,1));
+    width: 1.2rem;
+    height: 1.2rem;
+    border-radius: 9999px;
+    flex-shrink: 0;
+}
+.rightTableCardDescription{
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    flex:1;
+}
+.descriptionLine1{
+    background-color: rgb(229 229 229 / var(--tw-bg-opacity,1));
+    width: 100%;
+    height: 0.6rem;
+    border-radius: 0.15rem;
+}
+.descriptionLine2{
+    background-color: rgb(245 245 245 / var(--tw-bg-opacity,1));
+    width: 3rem;
+    height: 0.45rem;
+    border-radius: 0.15rem;
+}
+

@@ -1,0 +1,291 @@
+/* =====================
+   GLOBAL RESET
+===================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #444;
+}
+
+.root {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* =====================
+   HEADER
+===================== */
+.headerComponent {
+  height: 36px;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+  background: #f7f7f7;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.headerText {
+  color: #666;
+}
+
+/* =====================
+   MAIN LAYOUT
+===================== */
+.mainComponent {
+  flex: 1;
+  display: flex;
+  min-height: 0;
+}
+
+/* =====================
+   SIDEBAR
+===================== */
+.sidebar {
+  width: 240px;
+  padding: 16px;
+  border-right: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Mini header */
+.miniHeader {
+  height: 32px;
+  background: #111;
+  border-radius: 6px;
+}
+
+/* Mini calendar */
+.miniCalendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  font-size: 12px;
+  text-align: center;
+}
+
+.weekDay {
+  color: #888;
+}
+
+.date {
+  padding: 4px 0;
+}
+
+.currentDate {
+  background: #111;
+  color: #fff;
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Divider */
+.line {
+  height: 1px;
+  background: #e5e7eb;
+}
+
+/* Sidebar blocks */
+.sideBarBlocks {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.firstBlock {
+  width: 80px;
+  height: 10px;
+  background: #e5e5e5;
+  border-radius: 5px;
+}
+
+.secondBlock {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.item1 {
+  width: 10px;
+  height: 10px;
+  background: #bbb;
+  border-radius: 50%;
+}
+
+.item2 {
+  flex: 1;
+  height: 10px;
+  background: #e5e5e5;
+  border-radius: 5px;
+}
+
+/* =====================
+   CALENDAR
+===================== */
+.calendar {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+/* Top navigation */
+.topNavBar {
+  height: 48px;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.box1 {
+  width: 22px;
+  height: 22px;
+  background: #e5e5e5;
+  border-radius: 4px;
+}
+
+.box2 {
+  width: 100px;
+  height: 22px;
+  background: #e5e5e5;
+  border-radius: 4px;
+}
+
+.emptySpace {
+  flex: 1;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 8px;
+}
+
+.firstButton {
+  width: 52px;
+  height: 22px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+}
+
+.secondButton {
+  width: 70px;
+  height: 22px;
+  background: #f5f5f5;
+  border-radius: 4px;
+}
+
+/* =====================
+   MAIN CALENDAR GRID
+===================== */
+.mainCalendar {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 60px repeat(7, 1fr);
+  min-height: 0;
+}
+
+/* Time sidebar */
+.calendarSideBar {
+  border-right: 1px solid #e5e7eb;
+}
+
+.timeSlot {
+  height: 72px;
+  padding-top: 6px;
+  font-size: 11px;
+  color: #999;
+  text-align: right;
+  padding-right: 8px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+/* Day columns */
+.col1 {
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #f0f0f0;
+}
+
+.day {
+  height: 56px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: center;
+  padding-top: 6px;
+}
+
+.dayName {
+  display: block;
+  font-size: 12px;
+  color: #666;
+}
+
+.dateName {
+  font-size: 14px;
+}
+
+.currentDateName {
+  background: #111;
+  color: white;
+  font-size: 13px;
+  padding: 4px 7px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+/* Calendar body */
+.emptySpaceRelative {
+  flex: 1;
+  position: relative;
+}
+
+/* =====================
+   EVENTS
+===================== */
+.occupiedSlot1 {
+  position: absolute;
+  top: 40px;
+  left: 8px;
+  right: 8px;
+  height: 52px;
+  background: #e0e0e0;
+  border-radius: 4px;
+}
+
+.occupiedSlot2 {
+  position: absolute;
+  top: 72px;
+  left: 8px;
+  right: 8px;
+  height: 44px;
+  background: #222;
+  border-radius: 4px;
+}
+
+.occupiedSlot3 {
+  position: absolute;
+  top: 24px;
+  left: 8px;
+  right: 8px;
+  height: 60px;
+  background: #d9d9d9;
+  border-radius: 4px;
+}
+

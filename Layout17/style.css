@@ -1,0 +1,294 @@
+/* =====================
+   GLOBAL RESET
+===================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #444;
+}
+
+.root {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* =====================
+   HEADER
+===================== */
+.headerComponent {
+  height: 36px;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+  background: #f7f7f7;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.headerText {
+  color: #666;
+}
+
+/* =====================
+   MAIN LAYOUT
+===================== */
+.mainComponent {
+  flex: 1;
+  display: flex;
+  min-height: 0;
+}
+
+/* =====================
+   LEFT SIDEBAR
+===================== */
+.leftSideBar {
+  width: 260px;
+  padding: 16px;
+  border-right: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.headerLeftContent {
+  height: 32px;
+  background: #e5e5e5;
+  border-radius: 6px;
+}
+
+.secondLeftContent {
+  height: 36px;
+  background: #111;
+  border-radius: 6px;
+}
+
+/* Cards list */
+.leftContent {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.card,
+.selectedCard {
+  padding: 12px;
+  border-radius: 8px;
+  background: #fafafa;
+  border: 1px solid #eee;
+}
+
+.selectedCard {
+  border-color: #111;
+}
+
+.firstRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.firstBox {
+  width: 10px;
+  height: 10px;
+  background: #ccc;
+  border-radius: 50%;
+}
+
+.firstRowLine {
+  flex: 1;
+  height: 10px;
+  background: #e5e5e5;
+  border-radius: 6px;
+}
+
+.secondRow {
+  height: 10px;
+  width: 80%;
+  background: #f0f0f0;
+  border-radius: 6px;
+}
+
+/* =====================
+   CENTRAL CONTENT
+===================== */
+.centralContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+/* Top nav */
+.topNavBar {
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.button1 {
+  width: 28px;
+  height: 28px;
+  background: #e5e5e5;
+  border-radius: 6px;
+}
+
+.darkButton1 {
+  width: 28px;
+  height: 28px;
+  background: #111;
+  border-radius: 6px;
+}
+
+/* Center body */
+.mainCentralContent {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.centralForm {
+  width: 420px;
+}
+
+.centralForm{
+    width: 100%;
+    background: #fff;
+    border-radius: 6px;
+    margin-bottom: 16px;
+}
+
+.firstRow {
+  height: 12px;
+  width: 80%;
+  background: #e5e5e5;
+  border-radius: 6px;
+  margin-bottom: 16px;
+}
+
+/* Form card */
+.card2 {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.title1 {
+  height: 14px;
+  width: 90%;
+  background: #e5e5e5;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.title2 {
+  height: 14px;
+  width: 100%;
+  background: #f0f0f0;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+.submitButtons {
+  display: flex;
+  gap: 12px;
+}
+
+.submitButton1 {
+  flex: 1;
+  height: 36px;
+  background: #e5e5e5;
+  border-radius: 6px;
+}
+
+.submitButton2 {
+  flex: 1;
+  height: 36px;
+  background: #111;
+  border-radius: 6px;
+}
+
+/* =====================
+   RIGHT SIDEBAR
+===================== */
+.rightSideBar {
+  width: 260px;
+  padding: 16px;
+  border-left: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.rightTopBarContent {
+  height: 14px;
+  width: 120px;
+  background: #e5e5e5;
+  border-radius: 6px;
+}
+
+.rightContent {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.rightCard {
+  padding: 12px;
+  background: #fafafa;
+  border-radius: 8px;
+}
+
+.smallRightBox {
+  height: 10px;
+  width: 60px;
+  background: #e5e5e5;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.bigRightBox {
+  height: 32px;
+  background: #f0f0f0;
+  border-radius: 6px;
+}
+
+.rightWidget {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.rightIcon,
+.rightIcon2s {
+  width: 28px;
+  height: 18px;
+  background: #e5e5e5;
+  border-radius: 6px;
+}
+
+.rightButton {
+  width: 40px;
+  height: 18px;
+  background: #ccc;
+  border-radius: 12px;
+}
+
+.rightButton2 {
+  width: 40px;
+  height: 18px;
+  background: #111;
+  border-radius: 12px;
+}

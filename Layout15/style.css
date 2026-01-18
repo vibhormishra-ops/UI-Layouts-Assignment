@@ -1,0 +1,247 @@
+body{
+    margin: 0;
+    box-sizing: border-box;
+    height: 100vh;
+}
+.root{
+    box-sizing: border-box;
+    border-width: 0;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.headerComponent{
+    background-color:#e5e7eb;
+    padding-bottom: 0.15rem;
+    padding-top: 0.15rem;
+    border-bottom: 1px solid rgb(229 231 235 / var(--tw-border-opacity, 1));
+    
+}
+.headerText{
+    margin-left: 10px;
+    padding: 5px;
+    color: rgb(115 115 115 / var(--tw-text-opacity, 1));
+    font-size: 0.5rem;
+}
+.mainComponent{
+    flex: 1;
+    overflow: scroll;
+    display: flex;
+}
+.sideBar{
+    padding: 0.6rem;
+    border-right: 1px solid rgb(229 229 229 / var(--tw-border-opacity, 1));
+    gap: 0.15rem;
+    display: flex;
+    flex-direction: column;
+    width: 9.6rem;
+}
+.box1{
+    padding-left: 0.45rem;
+    padding-right: 0.45rem;
+    background-color: rgb(245 245 245 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    display: flex;
+    margin-bottom: 0.6rem;
+    height: 1.5rem;
+    align-items: center;
+}
+.innerBox1{
+    background-color: rgb(229 229 229 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    flex: 1;
+    height: 0.6rem;
+}
+.darkBox{
+    padding-left: 0.45rem;
+    padding-right: 0.45rem;
+    background-color: rgb(229 229 229 / var(--tw-border-opacity, 1));
+    display: flex;
+    height: 1.5rem;
+    align-items: center;
+}
+.innerDarkBox{
+    background-color: rgb(163 163 163 / var(--tw-text-opacity, 1));
+    border-radius: 0.15rem;
+    width: 3.6rem;
+    height: 0.6rem;
+
+}
+.lightBox{
+    padding-left: 0.45rem;
+    padding-right: 0.45rem;
+    display: flex;
+    height: 1.5rem;
+    align-items: center;
+}
+.innerLightBox{
+    background-color: rgb(229 229 229 / var(--tw-text-opacity, 1));
+    border-radius: 0.15rem;
+    width: 3.6rem;
+    height: 0.6rem;
+}
+.contentArea{
+    flex-direction: column;
+    display: flex;
+    flex: 1;
+}
+.topNavBar{
+    padding-left: 0.9rem;
+    padding-right: 0.9rem;
+    border-bottom:1px solid rgb(229 229 229 / var(--tw-border-opacity, 1));
+    align-items: center;
+    display: flex;
+    height: 2.1rem;
+}
+.innerBox3{
+    background-color: rgb(212 212 212 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 3.6rem;
+    height: 0.9rem;
+}
+.content{
+    padding: 0.9rem;
+    overflow: auto;
+    flex: 1;
+}
+.innerContent{
+    gap: 0.9rem;
+    flex-direction: column;
+    max-width: 25.2rem;
+    display: flex;
+}
+.firstBox{
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    border-bottom: 1px solid rgb(229 229 229 / var(--tw-border-opacity, 1));
+    padding-bottom: 0.9rem;
+}
+.rowOne{
+    border-radius: 0.15rem;
+    background-color: rgb(212 212 212 / var(--tw-border-opacity, 1));
+    width: 4.8rem;
+    height: 0.75rem;
+}
+.rowTwo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+}
+.firstItem{
+    gap: 0.15rem;
+    flex-direction: column;
+    display: flex;
+}
+.item1{
+    background-color: rgb(229 229 229 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 3.6rem;
+    height: 0.6rem;
+
+}
+.item2{
+    background-color: rgb(245 245 245 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 7.2rem;
+    height: 0.45rem;
+}
+.secondItem{
+    width: 9.6rem;
+    height: 1.5rem;
+    border-radius: 0.15rem;
+    background-color: rgb(245 245 245 / var(--tw-border-opacity, 1));
+}
+.rowThree{
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+}
+.item3{
+    background-color: rgb(229 229 229 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 3rem;
+    height: 0.6rem;
+}
+.item4{
+    background-color: rgb(245 245 245 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width:6rem;
+    height: 0.45rem;
+
+}
+.secondBox{
+    padding-bottom: 0.9rem;
+    border-bottom: 1px solid rgb(229 229 229 / var(--tw-text-opacity, 1));
+    gap: 0.6rem;
+    display: flex;
+    flex-direction: column;
+}
+.secondBoxRowOne{
+    border-radius: 0.15rem;
+    background-color: rgb(212 212 212 / var(--tw-border-opacity, 1));
+    width: 4.2rem;
+    height: 0.75rem;
+}
+.secondBoxRowSecond{
+    display: flex;
+    align-items:center;
+    justify-content: space-between;
+    flex-direction: row;
+}
+.secondBoxRowSecondItem1Box1{
+    background-color: rgb(229 229 229 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 4.8rem;
+    height: 0.6rem;
+}
+.secondBoxRowSecondItem1Box2{
+    background-color: rgb(245 245 245 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 8.4rem;
+    height: 0.45rem;
+}
+.secondBoxRowSecondItem2{
+    background-color: rgb(212 212 212 / var(--tw-border-opacity, 1));
+    border-radius: 9999px;
+    width: 1.8rem;
+    height: 0.9rem;
+}
+.thirdBoxRowSecondItem1Box1{
+    background-color: rgb(229 229 229 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 4.2rem;
+    height: 0.6rem;
+}
+.thirdBoxRowSecondItem1Box2{
+    background-color: rgb(245 245 245 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 7.2rem;
+    height: 0.45rem;
+}
+.thirdBoxRowSecondItem2{
+    background-color: rgb(23 23 23 / var(--tw-border-opacity, 1));
+    border-radius: 9999px;
+    width: 1.8rem;
+    height: 0.9rem;
+}
+.lastRow{
+    gap: 0.45rem;
+    flex-direction: row;
+    display: flex;
+    justify-content: flex-end;
+}
+.lastRowBox1{
+    background-color: rgb(229 229 229 / var(--tw-text-opacity, 1));
+    border-radius: 0.15rem;
+    width: 3.6rem;
+    height: 1.5rem;
+}
+.lastRowBox2{
+    background-color: rgb(23 23 23 / var(--tw-text-opacity, 1));
+    border-radius: 0.15rem;
+    width: 3.6rem;
+    height: 1.5rem;
+}

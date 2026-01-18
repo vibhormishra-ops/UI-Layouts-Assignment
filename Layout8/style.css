@@ -1,0 +1,165 @@
+body{
+    margin: 0;
+    box-sizing: border-box;
+    height: 100vh;
+}
+.root{
+    box-sizing: border-box;
+    border-width: 0;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.headerComponent{
+    background-color:#e5e7eb;
+    padding-bottom: 0.15rem;
+    padding-top: 0.15rem;
+    border-bottom: 1px solid rgb(229 231 235 / var(--tw-border-opacity, 1));
+    
+}
+.headerText{
+    margin-left: 10px;
+    padding: 5px;
+    color: rgb(115 115 115 / var(--tw-text-opacity, 1));
+    font-size: 0.5rem;
+}
+.mainComponent{
+    flex: 1;
+    overflow: scroll;
+    display: flex;
+    flex-direction: column;
+}
+.topNavBar{
+    padding-left: 0.9rem;
+    padding-right: 0.9rem;
+    border-bottom: 1px solid rgb(229 229 229 / var(--tw-border-opacity, 1));
+    gap: 0.6rem;
+    height: 2.1rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.searchBar{
+    background-color: rgb(229 229 229 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 7.2rem;
+    height: 0.9rem;
+}
+.emptySpace{
+    flex:1;
+}
+.icons{
+    display: flex;
+    flex-direction: row;
+}
+.icons > * + * {
+  margin-left: -0.3rem; /* -2 in Tailwind = -0.5rem or -8px */
+}
+.loginButton{
+    background-color: rgb(245 245 245 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 3.6rem;
+    height: 1.2rem;
+}
+.icon{
+    background-color: rgb(212 212 212 / var(--tw-border-opacity, 1));
+    border-radius: 9999px;
+    width: 1.2rem;
+    height: 1.2rem;
+    border: 2px solid white;
+}
+.contentArea{
+    padding: 0.9rem;
+    background-color: rgb(245 245 245 / var(--tw-border-opacity, 1));
+    overflow-x: auto;
+    gap: 0.6rem;
+    flex:1;
+    display: flex;
+    flex-direction: row;
+}
+.cardHolder{
+    padding:0.45rem;
+    background-color: rgb(229 229 229 / var(--tw-border-opacity, 1));
+    border-radius: 0.45rem;
+    flex-direction: column;
+    display: flex;
+    flex-shrink: 0;
+    width: 10.8rem;
+}
+.cardHolderHeader{
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 0.45rem;
+    align-items: center;
+    justify-content: space-between;
+}
+.button1{
+    background-color: rgb(163 163 163 / var(--tw-text-opacity, 1));
+    border-radius: 0.15rem;
+    width: 3.6rem;
+    height: 0.75rem;
+}
+.button2{
+    background-color: rgb(163 163 163 / var(--tw-text-opacity, 1));
+    border-radius: 0.15rem;
+    width: 0.9rem;
+    height: 0.75rem;
+}
+.cardHolderFooter{
+    background-color: rgb(212 212 212 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 100%;
+    height: 1.2rem;
+    margin-top: 0.3rem;
+}
+.cardHolderBody{
+    gap: 0.3rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    background-color: rgb(255 255 255 / var(--tw-border-opacity, 1));
+    padding: 0.42rem;
+    border-radius: 0.3rem;
+}
+.cardTitle{
+    background-color: rgb(229 229 229 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 100%;
+    height: 0.6rem;
+}
+.cardDescription{
+    background-color: rgb(245 245 245 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 75%;
+    height: 0.6rem;
+}
+.cardFooter{
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 0.3rem;
+}
+.cardFooterButton{
+    gap: 0.15rem;
+    display: flex;
+}
+.cardFooterButtonBody{
+    background-color: rgb(229 229 229 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 1.8rem;
+    height: 0.75rem;
+}
+.cardFooterIcon{
+    background-color: rgb(229 229 229 / var(--tw-border-opacity, 1));
+    border-radius: 9999px;
+    width: 0.9rem;
+    height: 0.9rem;
+}

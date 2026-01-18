@@ -1,0 +1,257 @@
+body{
+    margin: 0;
+    box-sizing: border-box;
+    height: 100vh;
+}
+.root{
+    box-sizing: border-box;
+    border-width: 0;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.headerComponent{
+    background-color:#e5e7eb;
+    padding-bottom: 0.15rem;
+    padding-top: 0.15rem;
+    border-bottom: 1px solid rgb(229 231 235 / var(--tw-border-opacity, 1));
+    
+}
+.headerText{
+    margin-left: 10px;
+    padding: 5px;
+    color: rgb(115 115 115 / var(--tw-text-opacity, 1));
+    font-size: 0.5rem;
+}
+.mainComponent{
+    flex: 1;
+    overflow: scroll;
+    display: flex;
+    flex-direction: row;
+}
+.sideBar{
+    display: flex;
+    flex-direction: column;
+    width: 9.6rem;
+    border-right: 1px solid rgb(229 229 229 / var(--tw-border-opacity, 1));
+}
+.sideBarHeader{
+    padding-left: 0.6rem;
+    padding-right: 0.6rem;
+    border-bottom:1px solid rgb(229 229 229 / var(--tw-border-opacity, 1));
+    display: flex;
+    height: 2.1rem;
+    align-items: center;
+}
+.sideBarComponent{
+    height: 1.2rem;
+    flex: 1;
+    background-color: rgb(245 245 245 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+}
+.contactHolder{
+    overflow: auto;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+}
+.darkCard{
+    padding-left: 0.6rem;
+    padding-right: 0.6rem;
+    background-color: rgb(245 245 245 / var(--tw-border-opacity, 1));
+    gap: 0.45rem;
+    align-items: center;
+    height: 2.4rem;
+    display: flex;
+    flex-direction: row;
+}
+.card{
+    padding-left: 0.6rem;
+    padding-right: 0.6rem;
+    gap: 0.45rem;
+    align-items: center;
+    height: 2.4rem;
+    display: flex;
+    flex-direction: row;
+}
+.image{
+    background-color: rgb(212 212 212 / var(--tw-border-opacity, 1));
+    border-radius: 9999px;
+    flex-shrink: 0;
+    width: 1.5rem;
+    height: 1.5rem;
+}
+.description{
+    gap: 0.15rem;
+    flex-direction: column;
+    flex: 1;
+    display: flex;
+}
+.topDescription{
+    display: flex;
+    justify-content: space-between;
+}
+.leftChild{
+    background-color: rgb(229 229 229 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 3.6rem;
+    height: 0.6rem;
+}
+.rightChild{
+    background-color: rgb(229 229 229 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 1.5rem;
+    height: 0.45rem;
+}
+.middleDescription{
+    background-color: rgb(245 245 245 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 100%;
+    height: 0.45rem;
+}
+.contentArea{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+.contentAreaNavBar{
+    padding-left: 0.9rem;
+    padding-right: 0.9rem;
+    border-bottom: 1px solid rgb(229 229 229 / var(--tw-border-opacity, 1));
+    gap: 0.45rem;
+    align-items: center;
+    height: 2.1rem;
+    display: flex;
+    flex-direction: row;
+}
+.profileIcon{
+    background-color: rgb(229 229 229 / var(--tw-border-opacity, 1));
+    border-radius: 999px;
+    width: 1.5rem;
+    height: 1.5rem;
+}
+.description{
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+}
+.line1{
+    background-color: rgb(229 229 229 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 4.8rem;
+    height: 0.75rem;
+}
+.emptySpace{
+    flex:1;
+}
+.box{
+    background-color: rgb(245 245 245 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 1.2rem;
+    height: 1.2rem;
+}
+.messageArea{
+    padding: 0.9rem;
+    overflow: auto;
+    gap: 0.6rem;
+    flex-direction: column;
+    display: flex;
+    flex: 1;
+}
+.messageBox1{
+    gap: 0.45rem;
+    display: flex;
+}
+.messageIcon1{
+    background-color: rgb(229 229 229 / var(--tw-border-opacity, 1));
+    border-radius: 9999px;
+    flex-shrink: 0;
+    width: 1.2rem;
+    height: 1.2rem;
+}
+.messageContent1{
+    padding: 0.6rem;
+    background-color: rgb(245 245 245 / var(--tw-border-opacity, 1));
+    border-radius: 0.6rem;
+    border-top-left-radius: 0px;
+    max-width: 16.8rem;
+}
+.actualMessage1{
+    background-color: rgb(229 229 229 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 9.6rem;
+    height: 0.6rem;
+}
+.actualMessage3{
+    background-color: rgb(229 229 229 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 12rem;
+    height: 0.6rem;
+}
+.actualMessage4{
+    background-color: rgb(64 64 64 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 8.4rem;
+    height: 0.6rem;
+}
+.actualdescription3{
+    background-color: rgb(229 229 229 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 7.2rem;
+    height: 0.6rem;
+    margin-top: 0.3rem;
+}
+.messageBox2{
+    display: flex;
+    align-self: flex-end;
+    gap: 0.45rem;
+}
+.messageIcon2{
+    padding: 0.6rem;
+    background-color: rgb(23 23 23 / var(--tw-border-opacity, 1));
+    border-radius: 0.6rem;
+    border-top-right-radius: 0px;
+    max-width: 16.8rem;
+}
+.actualMessage2{
+    background-color: rgb(64 64 64 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 7.2rem;
+    height: 0.6rem;
+}
+.actualdescription2{
+    background-color: rgb(64 64 64 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 4.8rem;
+    height: 0.6rem;
+    margin-top: 0.3rem;
+}
+.bottomSearchBar{
+    padding: 0.6rem;
+    border-top: 1px solid rgb(229 229 229 / var(--tw-border-opacity, 1));
+    gap: 0.45rem;
+    display: flex;
+    height: 3rem;
+    align-items: center;
+}
+.bottomIcon{
+    height: 1.5rem;
+    width: 1.5rem;
+    border-radius: 0.15rem;
+    background-color: rgb(245 245 245 / var(--tw-border-opacity, 1));
+}
+.bottomSearch{
+    background-color: rgb(245 245 245 / var(--tw-border-opacity, 1));
+    border-radius: 9999px;
+    flex: 1;
+    height: 1.8rem;
+}
+.searchIcon{
+    background-color: rgb(23 23 23 / var(--tw-border-opacity, 1));
+    border-radius: 9999px;
+    width: 1.5rem;
+    height: 1.5rem;
+}
+

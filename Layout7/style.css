@@ -1,0 +1,246 @@
+body{
+    margin: 0;
+    box-sizing: border-box;
+    height: 100vh;
+}
+.root{
+    box-sizing: border-box;
+    border-width: 0;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.headerComponent{
+    background-color:#e5e7eb;
+    padding-bottom: 0.15rem;
+    padding-top: 0.15rem;
+    border-bottom: 1px solid rgb(229 231 235 / var(--tw-border-opacity, 1));
+    
+}
+.headerText{
+    margin-left: 10px;
+    padding: 5px;
+    color: rgb(115 115 115 / var(--tw-text-opacity, 1));
+    font-size: 0.5rem;
+}
+.mainComponent{
+    flex: 1;
+    overflow: scroll;
+    display: flex;
+    flex-direction: column;
+}
+
+.topNavBar{
+    padding-left: 0.9rem;
+    padding-right: 0.9rem;
+    border-bottom: 1px solid rgb(229 229 229 / var(--tw-border-opacity, 1));
+    gap: 0.6rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    height: 2.1rem;
+}
+.firstButton{
+    background-color: rgb(229 229 229 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    height: 0.9rem;
+    width: 6rem;
+}
+.emptySpace{
+    flex:1;
+}
+.secondButton{
+    background-color: rgb(245 245 245 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 4.8rem;
+    height: 1.2rem;
+}
+.thirdButton{
+    background-color: rgb(23 23 23 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 3.6rem;
+    height: 1.2rem;
+
+}
+.secondNavBar{
+    border-bottom: 1px solid rgb(229 229 229 / var(--tw-border-opacity, 1));
+    gap: 0.3rem;
+    height: 1.8rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding-left: 0.9rem;
+    padding-right: 0.9rem;
+}
+.box1{
+    background-color: rgb(245 245 245 / var(--tw-border-opacity, 1));
+    border-radius: 9999px;
+    width: 4.2rem;
+    height: 1.05rem;
+}
+.searchBar{
+    background-color: rgb(245 245 245 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 7.2rem;
+    height: 1.05rem;
+}
+.contentArea{
+    overflow: auto;
+    flex: 1;
+}
+.content{
+    min-width: 100%;
+}
+.contentHeader{
+    padding-left: 0.6rem;
+    padding-right: 0.6rem;
+    background-color: rgb(245 245 245 / var(--tw-border-opacity, 1));
+    border-bottom: 1px solid rgb(229 229 229 / var(--tw-border-opacity, 1));
+    display: flex;
+    align-items: center;
+    top: 0px;
+    height: 1.5rem;
+    position: sticky;
+}
+.box-1{
+    background-color: rgb(229 229 229 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 1.8rem;
+    height: 0.75rem;
+}
+.box-2{
+    background-color: rgb(229 229 229 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 7.2rem;
+    height: 0.75rem;
+    margin-left: 0.6rem;
+}
+.box-3{
+    background-color: rgb(229 229 229 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 6rem;
+    height: 0.75rem;
+    margin-left: 0.6rem;
+}
+.box-4{
+    background-color: rgb(229 229 229 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 4.8rem;
+    height: 0.75rem;
+    margin-left: 0.6rem;
+}
+.box-5{
+    background-color: rgb(229 229 229 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 4.8rem;
+    height: 0.75rem;
+    margin-left: 0.6rem;
+}
+.box-6{
+    background-color: rgb(229 229 229 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 3.6rem;
+    height: 0.75rem;
+    margin-left: 0.6rem;
+}
+.box-7{
+    background-color: rgb(229 229 229 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 3rem;
+    height: 0.75rem;
+}
+.contentCard{
+    padding-left: 0.6rem;
+    padding-right: 0.6rem;
+    border-bottom: 1px solid rgb(245 245 245 / var(--tw-border-opacity, 1));
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    height: 2.1rem;
+}
+.cardBox2{
+    background-color: rgb(245 245 245 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 7.2rem;
+    height: 0.75rem;
+    margin-left:0.6rem;
+}
+.cardBox1{
+    background-color: rgb(229 229 229 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 1.8rem;
+    height: 0.75rem;
+}
+.cardBox3{
+    background-color: rgb(245 245 245 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 6rem;
+    height: 0.75rem;
+    margin-left:0.6rem;
+}
+.cardBox4{
+    background-color: rgb(245 245 245 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 4.8rem;
+    height: 0.75rem;
+    margin-left:0.6rem;
+}
+.cardBox5{
+    background-color: rgb(245 245 245 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 4.8rem;
+    height: 0.75rem;
+    margin-left:0.6rem;
+}
+.cardBox6{
+    background-color: rgb(229 229 229 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 3.6rem;
+    height: 0.75rem;
+    margin-left:0.6rem;
+}
+.card7Container{
+    gap: 0.3rem;
+    width: 3rem;
+    display: flex;
+}
+.cardBox7{
+    background-color: rgb(229 229 229 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 0.9rem;
+    height: 0.9rem;
+}
+.footerComponent{
+    padding-left: 0.9rem;
+    padding-right: 0.9rem;
+    border-top: 1px solid rgb(229 229 229 / var(--tw-border-opacity, 1));
+    display: flex;
+    height: 1.8rem;
+    align-items: center;
+    justify-content: space-between;
+}
+.footerCard1{
+    background-color: rgb(229 229 229 / var(--tw-border-opacity, 1));
+    border-radius: 0.15rem;
+    width: 4.8rem;
+    height: 0.75rem;
+}
+.footerCard2{
+    display: flex;
+    flex-direction: row;
+    gap: 0.3rem;
+}
+.icon1{
+    background-color: rgb(245 245 245 / var(--tw-border-opacity, 1));
+    height: 1.2rem;
+    width: 1.2rem;
+    border-radius: 0.15rem;
+}
+.icon2{
+    background-color: rgb(229 229 229 / var(--tw-border-opacity, 1));
+    height: 1.2rem;
+    width: 1.2rem;
+    border-radius: 0.15rem;
+}
